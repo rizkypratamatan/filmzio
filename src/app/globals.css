@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+	--background-100: #ffffff;
+	--background-200: #f1f3f4;
+	--background-300: #ce1e1e;
+	--border-100: #e9ecef;
+	--border-200: #ced4da;
+	--border-300: #ced4da;
+	--icon-100: #6c757d;
+	--shadow-100: rgba(0, 0, 0, .075);
+	--text-100: #212529;
+	--text-200: #fff;
+	--text-300: #555;
+}
+
+@theme inline {
+	--color-background-100: var(--background-100);
+	--color-background-200: var(--background-200);
+	--color-background-300: var(--background-300);
+	--color-border-100: var(--border-100);
+	--color-border-200: var(--border-200);
+	--color-border-300: var(--border-300);
+	--color-icon-100: var(--icon-100);
+	--color-shadow-100: var(--shadow-100);
+	--color-text-100: var(--text-100);
+	--color-text-200: var(--text-200);
+	--color-text-300: var(--text-300);
+	--font-lato: var(--font-lato);
+}
+
+:root[data-theme='dark'] {
+	--background-100: #1b1b1b;
+	--background-200: #222;
+	--background-300: #ce1e1e;
+	--border-100: #222;
+	--border-200: #ce1212;
+	--border-300: #333;
+	--icon-100: #f9fafb;
+	--text-100: #f9f9f9;
+	--text-300: #f9fafb;
+}
+
+@layer base {
+	body {
+		@apply bg-background-100 font-lato text-text-100;
+	}
+
+	input {
+		@apply focus:outline-none;
+	}
+
+	button {
+		@apply cursor-pointer;
+	}
+}
