@@ -11,7 +11,9 @@ const LayoutProvider: React.FC<Props> = async({children}) => {
 	return <Fragment>
 		<Header/>
 		<Sidebar/>
-		{children}
+		<div className="pl-50 pt-17.5">
+			{children}
+		</div>
 	</Fragment>;
 };
 

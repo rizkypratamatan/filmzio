@@ -6,28 +6,34 @@
 	--background-100: #ffffff;
 	--background-200: #f1f3f4;
 	--background-300: #ce1e1e;
+	--background-rgba-100: rgba(0, 0, 0, 0.9);
 	--border-100: #e9ecef;
 	--border-200: #ced4da;
 	--border-300: #ced4da;
+	--border-400: #333;
 	--icon-100: #6c757d;
 	--shadow-100: rgba(0, 0, 0, .075);
 	--text-100: #212529;
 	--text-200: #fff;
 	--text-300: #555;
+	--text-400: #aaa;
 }
 
 @theme inline {
 	--color-background-100: var(--background-100);
 	--color-background-200: var(--background-200);
 	--color-background-300: var(--background-300);
+	--color-background-rgba-100: var(--background-rgba-100);
 	--color-border-100: var(--border-100);
 	--color-border-200: var(--border-200);
 	--color-border-300: var(--border-300);
+	--color-border-400: var(--border-400);
 	--color-icon-100: var(--icon-100);
 	--color-shadow-100: var(--shadow-100);
 	--color-text-100: var(--text-100);
 	--color-text-200: var(--text-200);
 	--color-text-300: var(--text-300);
+	--color-text-400: var(--text-400);
 	--font-lato: var(--font-lato);
 }
 
@@ -54,5 +60,15 @@
 
 	button {
 		@apply cursor-pointer;
+	}
+}
+
+@layer components {
+	.hero {
+		@apply grid grid-cols-[3fr_1fr_1fr] grid-rows-[15.625rem_15.625rem] h-125;
+	}
+
+	.hero-play-icon {
+		@apply absolute left-[calc(50%-1.75rem)] top-[calc(50%-1.75rem)] size-14 text-text-200;
 	}
 }
